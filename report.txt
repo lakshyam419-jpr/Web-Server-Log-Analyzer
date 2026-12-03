@@ -1,0 +1,10 @@
+WEB SERVER LOG ANALYSIS REPORT
+--------------------------------
+Unique IP addresses: 5
+Status counts: {200: 5, 401: 3, 404: 1, 500: 1}
+Endpoint counts: {'/home': 3, '/login': 4, '/products': 1, '/products/42': 1, '/checkout': 1}
+Total bytes served: 27520
+Error rate: 50.0%
+Malformed lines: 2
+Most requested endpoint: /login
+IP with most 401 errors: 192.168.1.10
